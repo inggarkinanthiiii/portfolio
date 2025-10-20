@@ -899,6 +899,34 @@ p {
   .hamburger {
     display: flex;
   }
+.hero {
+  height: 100vh;
+  padding: 100px 1rem 1rem;  /* top padding 100px agar tidak tertutup menu */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+  .hero-container {
+    max-width: 100%;
+    padding: 0 1rem;
+    text-align: center;
+    margin-top: 2rem;  /* jarak dari atas hero */
+    order: 2;   
+  }
+
+  .hero-title {
+    font-size: 2rem;      /* sesuaikan ukuran teks */
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
 
   .about-content {
     grid-template-columns: 1fr;
@@ -909,9 +937,19 @@ p {
   .about-text {
     padding-right: 0;
   }
+    .about-image {
+    margin-bottom: 2rem;  /* jarak gambar dengan teks & tombol */
+    order: 1;              /* tampilkan gambar di atas */
+  }
 
   .about-stats {
     justify-content: center;
+  }
+
+  .profile-image {
+    width: 250px;    /* ukuran lebih pas di HP */
+    height: 250px;
+    margin: 0 auto;
   }
 
   .contact-content {
