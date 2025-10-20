@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoChat-Discord | Project Detail</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at 20% 30%, rgba(180, 0, 255, 0.25), transparent 60%),
+                  radial-gradient(circle at 80% 70%, rgba(100, 0, 255, 0.25), transparent 70%),
+                  linear-gradient(135deg, #0a0014, #1a0033, #30005a);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      background-attachment: fixed;
+    }
+
+    header {
+      padding: 2rem;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #fff;
+      text-shadow: 0 0 15px #b400ff;
+      margin-bottom: 0.5rem;
+    }
+
+    .back-button {
+      display: inline-block;
+      margin-top: 1rem;
+      color: #b400ff;
+      text-decoration: none;
+      border: 2px solid #b400ff;
+      padding: 0.5rem 1.5rem;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .back-button:hover {
+      background: #b400ff;
+      color: #fff;
+      box-shadow: 0 0 15px #b400ff;
+    }
+
+    .project-detail {
+      max-width: 1100px;
+      margin: 4rem auto;
+      padding: 2.5rem;
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(180, 0, 255, 0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .top-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .project-text {
+      flex: 1 1 55%;
+    }
+
+    .project-image {
+      flex: 1 1 40%;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(180, 0, 255, 0.3);
+      width: 100%;
+    }
+
+    .project-description {
+      margin-top: 1rem;
+      line-height: 1.8;
+      color: #dcdcdc;
+    }
+
+    .project-stats {
+      display: flex;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    .stat-box {
+      background: rgba(180, 0, 255, 0.15);
+      border: 1px solid rgba(180, 0, 255, 0.4);
+      padding: 0.8rem 1.2rem;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .project-links {
+      margin-top: 1.5rem;
+    }
+
+    .project-links a {
+      background: #b400ff;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-right: 1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 15px rgba(180, 0, 255, 0.4);
+    }
+
+    .project-links a:hover {
+      background: #fff;
+      color: #b400ff;
+      box-shadow: 0 0 25px #b400ff;
+    }
+
+    .section {
+      margin-top: 3rem;
+    }
+
+    .section h2 {
+      color: #b400ff;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    ul.features {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    ul.features li {
+      margin-bottom: 0.8rem;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    ul.features li::before {
+      content: "⚡";
+      position: absolute;
+      left: -1rem;
+      color: #b400ff;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .tech-tag {
+      background: rgba(180, 0, 255, 0.2);
+      border: 1px solid rgba(180, 0, 255, 0.5);
+      color: #fff;
+      padding: 0.4rem 1rem;
+      border-radius: 15px;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .tech-tag:hover {
+      background: #b400ff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+     <!-- Navigation -->
+      
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Deana</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+  <header>
+    <a href="index.html#portfolio" class="back-button">← Back to Portfolio</a>
+  </header>
+
+
+  <section class="project-detail">
+    <div class="top-section">
+      <div class="project-text">
+        <p class="project-description">
+          AutoChat adalah solusi otomatisasi untuk mengirim pesan ke saluran Discord secara terjadwal.
+          Pengguna dapat menentukan saluran tujuan, isi pesan, dan interval penundaan pengiriman pesan.
+          Program ini berjalan 24/7, memungkinkan pengiriman pesan otomatis tanpa intervensi manual,
+          sehingga memudahkan promosi atau komunikasi di Discord secara efisien.
+        </p>
+
+        <div class="project-stats">
+          <div class="stat-box">🧠 9 Test Messages</div>
+          <div class="stat-box">⚙️ 4 Run Intervals</div>
+        </div>
+
+        <div class="project-links">
+          <a href="#" target="_blank">🔗 Live Demo</a>
+          <a href="https://github.com/username/AutoChat-Discord" target="_blank">💻 GitHub</a>
+        </div>
+      </div>
+
+      <img src="images/2.jpg" alt="AutoChat Discord Preview" class="project-image" />
+    </div>
+
+    <div class="section">
+      <h2>Key Features</h2>
+      <ul class="features">
+        <li>Customize the message content as needed.</li>
+        <li>Send messages to multiple Discord channels simultaneously.</li>
+        <li>Set custom delay intervals between messages for controlled scheduling.</li>
+        <li>Runs non-stop to ensure continuous communication automation.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Technologies Used</h2>
+      <div class="tech-tags">
+        <span class="tech-tag">ReactJS</span>
+        <span class="tech-tag">Axios</span>
+        <span class="tech-tag">TailwindCSS</span>
+        <span class="tech-tag">Material UI</span>
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">FastAPI</span>
+        <span class="tech-tag">SQLite</span>
+        <span class="tech-tag">Vite</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
